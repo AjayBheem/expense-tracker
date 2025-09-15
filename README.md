@@ -15,3 +15,8 @@ A full-stack web application to manage and track personal expenses, built using 
 - **Database:** SQLite  
 
 ## 📂 Project Structure  
+expense-tracker/
+│── backend/ # Node.js + Express API
+│── frontend/ # React.js application
+│── database/ # SQLite database file
+│── README.md
