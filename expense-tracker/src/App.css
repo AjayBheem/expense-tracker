@@ -1,0 +1,178 @@
+/* General App styling */
+.App {
+  max-width: 900px;
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #fefefe;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Summary section */
+.summary {
+  background-color: #f0f8ff;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.header{
+  background-image: url("https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png");
+  height: 20vh;
+  background-size: cover;
+}
+.header div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 30px;
+}
+.header span{
+  color: blue;
+  font-weight: 500;
+}
+.summary p {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select, button {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Transaction list styling */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 8px;
+  margin-bottom: 5px;
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  border: 1px solid #eee;
+}
+
+li button {
+  margin-left: 10px;
+  background-color: #ff4d4d;
+}
+
+li button:hover {
+  background-color: #e04343;
+}
+.balance-positive {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.balance-negative {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+.filter-buttons {
+  margin: 20px 20px 20px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.filter-buttons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.filter-buttons button.all {
+  background-color: #1976d2; /* blue */
+}
+
+.filter-buttons button.income {
+  background-color: #009688; /* teal */
+}
+
+.filter-buttons button.expenses {
+  background-color: #f44336; /* red */
+}
+
+.filter-buttons button:hover {
+  opacity: 0.8; /* subtle hover effect */
+}
+
+.filter-buttons button.active {
+  box-shadow: 0 0 5px rgba(0,0,0,0.3); /* highlight active */
+  transform: scale(1.05);
+}
+/* Write your CSS here */
+.container5 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin: 16px;
+}
+
+.container2 {
+  height: 130px;
+  width: 250px;
+  background-color: #ecfccb;
+  border: 2px solid #84cc16;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  border-radius: 15px;
+}
+.container3 {
+  height: 130px;
+  width: 250px;
+  background-color: #cffafe;
+  border: 2px solid #06b6d4;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  border-radius: 15px;
+}
+.container4 {
+  height: 130px;
+  width: 250px;
+  background-color: #ede9fe;
+  border: 2px solid #7c3aed;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  border-radius: 15px;
+}
+
+.img {
+  height: 100px;
+  width: 100px;
+  padding-top: 15px;
+}
